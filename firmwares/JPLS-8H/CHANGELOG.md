@@ -2,6 +2,12 @@
 
 🇬🇧 **English** · [🇩🇪 Deutsch](CHANGELOG.de.md)
 
+## v142 — 2026-11-30
+
+- Version Update 142
+
+<sub>Issue [#78](../../../../issues/78) · File `142_JPLS-8H_app_0142_0331_155951.bin` · SHA-256 `7c264711e9d0…`</sub>
+
 ## v38 — 2026-11-27
 
 - Optimize package splitting logic

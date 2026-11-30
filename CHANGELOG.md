@@ -4,6 +4,12 @@
 
 Every archived firmware version, newest first.
 
+## JPLS-8H — v142 — 2026-11-30
+
+- Version Update 142
+
+<sub>Issue [#78](issues/78) · [142_JPLS-8H_app_0142_0331_155951.bin](firmwares/JPLS-8H/142/142_JPLS-8H_app_0142_0331_155951.bin)</sub>
+
 ## JPLS-8H — v38 — 2026-11-27
 
 - Optimize package splitting logic

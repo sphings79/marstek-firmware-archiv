@@ -1,0 +1,32 @@
+{
+  "url": "https://static-eu.marstekenergy.com/uploads/ota/20260331/JPLS-8H_app_0142_0331_155951.bin",
+  "apiResponse": {
+    "code": "1",
+    "content": "English",
+    "newVerion": "142",
+    "otaWay": "otaSelfBoot",
+    "data": "https://static-eu.marstekenergy.com/uploads/ota/20260331/JPLS-8H_app_0142_0331_155951.bin",
+    "english": "",
+    "chinese": "版本更新 142",
+    "japanese": "",
+    "remark": "优化dod并网回差",
+    "is_boot": "N",
+    "is_http": "N",
+    "size": 169984,
+    "crc": ""
+  },
+  "deviceType": "JPLS-8H",
+  "version": "142",
+  "firmwareType": null,
+  "releaseNote": "版本更新 142",
+  "releaseNoteDE": "Versionsupdate 142",
+  "releaseNoteEN": "Version Update 142",
+  "archivedAt": "2026-11-30T20:11:40Z",
+  "archivedFilename": "142_JPLS-8H_app_0142_0331_155951.bin",
+  "archivedFilesize": 169984,
+  "archivedSha256": "7c264711e9d08dd8f81cc88a6c63e245e09133072016b0afc8bbf96d457f059b",
+  "apiCrc": null,
+  "apiSize": null,
+  "verified": null,
+  "issueNumber": 78
+}
