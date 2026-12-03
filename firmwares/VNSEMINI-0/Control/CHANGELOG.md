@@ -12,3 +12,9 @@
 
 <sub>Issue [#70](../../../../../issues/70) · File `309_control_VNSEMINI-0_PMU_V135_186556_42_FF_152925.bin` · SHA-256 `8b5e8ce6a7fe…`</sub>
 
+## v301 — 2026-12-03
+
+- Optimize PMU software to adapt to interaction bugs in the latest app release
+
+<sub>Issue [#79](../../../../../issues/79) · File `301_control_VNSEMINI-0_PMU_V12D_182500_35_FF_093314.bin` · SHA-256 `c772be72b816…`</sub>
+

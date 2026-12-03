@@ -699,6 +699,18 @@
      "noteDE": "1. Optimieren Sie die Zuverlässigkeit der lokalen API im LAN\n2. Nullpunktstromkalibrierung optimieren (verwendet mit DC-Version V269 oder V513)\n3. Fügen Sie die Stromzähler EcoTracker P1 und HomeWizard p1 hinzu\n4. Fügen Sie eine starke Ladelogik hinzu (wenn das Stromnetz online ist, liegt der SOC unter 5 % und es wird in jedem Modus auf 10 % geladen).\n5. Fügen Sie eine Schaltfläche hinzu, um die Werkseinstellungen wiederherzustellen, indem Sie sie zehn Sekunden lang gedrückt halten."
     },
     {
+     "type": "Control",
+     "version": "301",
+     "display": "301",
+     "beta": false,
+     "file": "firmwares/VNSEMINI-0/Control/301/301_control_VNSEMINI-0_PMU_V12D_182500_35_FF_093314.bin",
+     "size": 182532,
+     "sha256": "c772be72b8168d3fe92f6382ba3580b190f086ab85108920b9597b4c9c06e985",
+     "date": "2026-12-03",
+     "noteEN": "Optimize PMU software to adapt to interaction bugs in the latest app release",
+     "noteDE": "Optimieren Sie die PMU-Software, um sie an neu veröffentlichte App-Interaktionsfehler anzupassen"
+    },
+    {
      "type": "Micro",
      "version": "270",
      "display": "270",

@@ -2,6 +2,12 @@
 
 [🇬🇧 English](CHANGELOG.md) · 🇩🇪 **Deutsch**
 
+## Control v301 — 2026-12-03
+
+- Optimieren Sie die PMU-Software, um sie an neu veröffentlichte App-Interaktionsfehler anzupassen
+
+<sub>Issue [#79](../../../../issues/79) · Datei `301_control_VNSEMINI-0_PMU_V12D_182500_35_FF_093314.bin` · SHA-256 `c772be72b816…`</sub>
+
 ## Control v309 — 2026-11-19
 
 - Optimieren Sie die Zuverlässigkeit der lokalen API im LAN

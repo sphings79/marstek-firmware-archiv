@@ -4,6 +4,12 @@
 
 Alle archivierten Firmware-Versionen, chronologisch (neueste zuerst).
 
+## VNSEMINI-0 — Control v301 — 2026-12-03
+
+- Optimieren Sie die PMU-Software, um sie an neu veröffentlichte App-Interaktionsfehler anzupassen
+
+<sub>Issue [#79](issues/79) · [301_control_VNSEMINI-0_PMU_V12D_182500_35_FF_093314.bin](firmwares/VNSEMINI-0/Control/301/301_control_VNSEMINI-0_PMU_V12D_182500_35_FF_093314.bin)</sub>
+
 ## JPLS-8H — v142 — 2026-11-30
 
 - Versionsupdate 142
