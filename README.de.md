@@ -1,7 +1,7 @@
 # Marstek Firmware Archiv
 
 [![Stars](https://img.shields.io/github/stars/sphings79/marstek-firmware-archiv?style=flat&logo=github&label=Sterne)](https://github.com/sphings79/marstek-firmware-archiv/stargazers)
-[![Firmware](https://img.shields.io/badge/Firmware--Dateien-83-blue)](#verfügbare-firmware)
+[![Firmware](https://img.shields.io/badge/Firmware--Dateien-85-blue)](#verfügbare-firmware)
 [![Updated](https://img.shields.io/github/last-commit/sphings79/marstek-firmware-archiv?label=zuletzt%20aktualisiert)](https://github.com/sphings79/marstek-firmware-archiv/commits/main)
 
 [🇬🇧 English](README.md) · 🇩🇪 **Deutsch**
@@ -46,7 +46,7 @@ Englisch, SHA-256-Prüfsumme, Dateigröße und Changelog pro Version.
 | `VNSA-0` | Marstek Venus A | [16 Versionen](#vnsa-0--marstek-venus-a) |
 | `VNSD-0` | Marstek Venus D | [14 Versionen](#vnsd-0--marstek-venus-d) |
 | `VNSE3-0` | Marstek Venus E 3.0 | [19 Versionen](#vnse3-0--marstek-venus-e-30) |
-| `VNSEMINI-0` | Marstek Venus E Mini | [3 Versionen](#vnsemini-0--marstek-venus-e-mini) |
+| `VNSEMINI-0` | Marstek Venus E Mini | [5 Versionen](#vnsemini-0--marstek-venus-e-mini) |
 
 Der Gerätecode steht in der Marstek-App bzw. wird vom
 [Firmware-Checker](#-firmware-checker-tool) direkt mit ausgelesen.
@@ -312,16 +312,23 @@ einreichen:
 | v309 | 182.21 KB | 2026-11-19 | [📁 309_control_VNSEMINI-0_PMU_V135_186556_42_FF_152925.bin](firmwares/VNSEMINI-0/Control/309/309_control_VNSEMINI-0_PMU_V135_186556_42_FF_152925.bin) | [#70](../../issues/70) | 1. Optimieren Sie die Zuverlässigkeit der lokalen API im LAN<br>2. Nullpunktstromkalibrierung optimieren (verwendet mit DC-Version V269 oder V513)<br>3. Fügen Sie die Stromzähler EcoTracker P1 und HomeWizard p1 hinzu<br>4. Fügen Sie eine starke Ladelogik hinzu (wenn das Stromnetz online ist, liegt der SOC unter 5 % und es wird in jedem Modus auf 10 % geladen).<br>5. Fügen Sie eine Schaltfläche hinzu, um die Werkseinstellungen wiederherzustellen, indem Sie sie zehn Sekunden lang gedrückt halten. |
 | v301 | 178.25 KB | 2026-12-03 | [📁 301_control_VNSEMINI-0_PMU_V12D_182500_35_FF_093314.bin](firmwares/VNSEMINI-0/Control/301/301_control_VNSEMINI-0_PMU_V12D_182500_35_FF_093314.bin) | [#79](../../issues/79) | Optimieren Sie die PMU-Software, um sie an neu veröffentlichte App-Interaktionsfehler anzupassen |
 
+#### DCDC
+
+| Version | Größe | Hinzugefügt | Download | Issue | Änderungen |
+|---------|-------|-------------|----------|-------|------------|
+| v269 | 49.11 KB | 2026-12-07 | [📁 269_dcdc_VNSEMINI-0_DCDC_V10D_50260_E4_FF_153951.bin](firmwares/VNSEMINI-0/DCDC/269/269_dcdc_VNSEMINI-0_DCDC_V10D_50260_E4_FF_153951.bin) | - | 1. Optimize the reliability of the Local API for use within the local network.<br>2. Optimize zero-point current calibration (use with DC version V269 or V513).<br>3. Add EcoTracker P1 and HomeWizard P1 electricity meters.<br>4. Add strong charging logic (when the |
+
 #### Micro
 
 | Version | Größe | Hinzugefügt | Download | Issue | Änderungen |
 |---------|-------|-------------|----------|-------|------------|
+| v276 | 97.26 KB | 2026-12-07 | [📁 276_micro_VNSEMINI-0_INV_V114_99560_E7_FFF_105225.bin](firmwares/VNSEMINI-0/Micro/276/276_micro_VNSEMINI-0_INV_V114_99560_E7_FFF_105225.bin) | - | 1. Optimize the reliability of the Local API for use within the local network.<br>2. Optimize zero-point current calibration (use with DC version V269 or V513).<br>3. Add EcoTracker P1 and HomeWizard P1 electricity meters.<br>4. Add strong charging logic (when the |
 | v270 | 98.57 KB | 2026-10-29 | [📁 270_micro_VNSEMINI-0_INV_V10E_100904_AA_FF_111659.bin](firmwares/VNSEMINI-0/Micro/270/270_micro_VNSEMINI-0_INV_V10E_100904_AA_FF_111659.bin) | [#55](../../issues/55) | 1. Netzgebundene Ladeleistungsbegrenzung 800W/1500W hinzufügen (verfügbar nach App-Anpassung)<br>2. Optimieren Sie die Temperaturregelung, um die Leistung des Wärmemanagements zu verbessern |
 
 ---
 
-**Firmware-Dateien gesamt:** 83
-**Zuletzt aktualisiert:** 2026-12-03 01:51:42 UTC
+**Firmware-Dateien gesamt:** 85
+**Zuletzt aktualisiert:** 2026-12-07 02:39:53 UTC
 
 ## Mitmachen
 

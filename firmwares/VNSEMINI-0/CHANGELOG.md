@@ -2,6 +2,24 @@
 
 🇬🇧 **English** · [🇩🇪 Deutsch](CHANGELOG.de.md)
 
+## Micro v276 — 2026-12-07
+
+- Optimize the reliability of the Local API for use within the local network.
+- Optimize zero-point current calibration (use with DC version V269 or V513).
+- Add EcoTracker P1 and HomeWizard P1 electricity meters.
+- Add strong charging logic (when the
+
+<sub>File `276_micro_VNSEMINI-0_INV_V114_99560_E7_FFF_105225.bin` · SHA-256 `e0e1c1df3f38…`</sub>
+
+## DCDC v269 — 2026-12-07
+
+- Optimize the reliability of the Local API for use within the local network.
+- Optimize zero-point current calibration (use with DC version V269 or V513).
+- Add EcoTracker P1 and HomeWizard P1 electricity meters.
+- Add strong charging logic (when the
+
+<sub>File `269_dcdc_VNSEMINI-0_DCDC_V10D_50260_E4_FF_153951.bin` · SHA-256 `efd4c1a9ec22…`</sub>
+
 ## Control v301 — 2026-12-03
 
 - Optimize PMU software to adapt to interaction bugs in the latest app release

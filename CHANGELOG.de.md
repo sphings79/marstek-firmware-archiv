@@ -4,6 +4,24 @@
 
 Alle archivierten Firmware-Versionen, chronologisch (neueste zuerst).
 
+## VNSEMINI-0 — Micro v276 — 2026-12-07
+
+- Optimize the reliability of the Local API for use within the local network.
+- Optimize zero-point current calibration (use with DC version V269 or V513).
+- Add EcoTracker P1 and HomeWizard P1 electricity meters.
+- Add strong charging logic (when the
+
+<sub>[276_micro_VNSEMINI-0_INV_V114_99560_E7_FFF_105225.bin](firmwares/VNSEMINI-0/Micro/276/276_micro_VNSEMINI-0_INV_V114_99560_E7_FFF_105225.bin)</sub>
+
+## VNSEMINI-0 — DCDC v269 — 2026-12-07
+
+- Optimize the reliability of the Local API for use within the local network.
+- Optimize zero-point current calibration (use with DC version V269 or V513).
+- Add EcoTracker P1 and HomeWizard P1 electricity meters.
+- Add strong charging logic (when the
+
+<sub>[269_dcdc_VNSEMINI-0_DCDC_V10D_50260_E4_FF_153951.bin](firmwares/VNSEMINI-0/DCDC/269/269_dcdc_VNSEMINI-0_DCDC_V10D_50260_E4_FF_153951.bin)</sub>
+
 ## VNSEMINI-0 — Control v301 — 2026-12-03
 
 - Optimieren Sie die PMU-Software, um sie an neu veröffentlichte App-Interaktionsfehler anzupassen
