@@ -14,7 +14,7 @@
 // value; the size in the file name is the file size minus 32). Such values are
 // accepted when the XOR-8 of the whole file or of the payload matches.
 
-const KEY = { Control: 'control', BMS: 'bms', MPPT: 'mppt', Micro: 'micro' };
+const KEY = { Control: 'control', BMS: 'bms', MPPT: 'mppt', Micro: 'micro', DCDC: 'dcdc' };
 
 function crc16modbus(buf) {
   let crc = 0xffff;
@@ -37,7 +37,7 @@ function xor8(buf, start = 0) {
 function expected(metadata, firmwareType) {
   const data = metadata && metadata.apiResponse && metadata.apiResponse.data;
   if (!data || typeof data !== 'object') return null;
-  const keys = firmwareType && KEY[firmwareType] ? [KEY[firmwareType]] : ['control', 'bms', 'mppt', 'micro'];
+  const keys = firmwareType && KEY[firmwareType] ? [KEY[firmwareType]] : ['control', 'bms', 'mppt', 'micro', 'dcdc'];
   for (const k of keys) {
     const slot = data[k];
     if (slot && typeof slot === 'object' && (slot.crc || slot.size)) {
