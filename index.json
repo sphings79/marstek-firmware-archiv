@@ -711,6 +711,30 @@
      "noteDE": "Optimieren Sie die PMU-Software, um sie an neu veröffentlichte App-Interaktionsfehler anzupassen"
     },
     {
+     "type": "DCDC",
+     "version": "269",
+     "display": "269",
+     "beta": false,
+     "file": "firmwares/VNSEMINI-0/DCDC/269/269_dcdc_VNSEMINI-0_DCDC_V10D_50260_E4_FF_153951.bin",
+     "size": 50292,
+     "sha256": "efd4c1a9ec22770057028916e71897e1b8877edf45952ec693ec18277875b65c",
+     "date": "2026-12-07",
+     "noteEN": "1. Optimize the reliability of the Local API for use within the local network.\n2. Optimize zero-point current calibration (use with DC version V269 or V513).\n3. Add EcoTracker P1 and HomeWizard P1 electricity meters.\n4. Add strong charging logic (when the",
+     "noteDE": "1. Optimize the reliability of the Local API for use within the local network.\n2. Optimize zero-point current calibration (use with DC version V269 or V513).\n3. Add EcoTracker P1 and HomeWizard P1 electricity meters.\n4. Add strong charging logic (when the"
+    },
+    {
+     "type": "Micro",
+     "version": "276",
+     "display": "276",
+     "beta": false,
+     "file": "firmwares/VNSEMINI-0/Micro/276/276_micro_VNSEMINI-0_INV_V114_99560_E7_FFF_105225.bin",
+     "size": 99592,
+     "sha256": "e0e1c1df3f3834e622ab198893ed4cc1a11954e8d28787d83ee9e742fc7745a5",
+     "date": "2026-12-07",
+     "noteEN": "1. Optimize the reliability of the Local API for use within the local network.\n2. Optimize zero-point current calibration (use with DC version V269 or V513).\n3. Add EcoTracker P1 and HomeWizard P1 electricity meters.\n4. Add strong charging logic (when the",
+     "noteDE": "1. Optimize the reliability of the Local API for use within the local network.\n2. Optimize zero-point current calibration (use with DC version V269 or V513).\n3. Add EcoTracker P1 and HomeWizard P1 electricity meters.\n4. Add strong charging logic (when the"
+    },
+    {
      "type": "Micro",
      "version": "270",
      "display": "270",

@@ -2,6 +2,15 @@
 
 [🇬🇧 English](CHANGELOG.md) · 🇩🇪 **Deutsch**
 
+## v276 — 2026-12-07
+
+- Optimize the reliability of the Local API for use within the local network.
+- Optimize zero-point current calibration (use with DC version V269 or V513).
+- Add EcoTracker P1 and HomeWizard P1 electricity meters.
+- Add strong charging logic (when the
+
+<sub>Datei `276_micro_VNSEMINI-0_INV_V114_99560_E7_FFF_105225.bin` · SHA-256 `e0e1c1df3f38…`</sub>
+
 ## v270 — 2026-10-29
 
 - Netzgebundene Ladeleistungsbegrenzung 800W/1500W hinzufügen (verfügbar nach App-Anpassung)
