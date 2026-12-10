@@ -4,6 +4,12 @@
 
 Every archived firmware version, newest first.
 
+## HME-4 — v202512040647 — 2026-12-10
+
+_No release notes._
+
+<sub>Issue [#82](issues/82) · [HME-4_202512040647_110620.rbl](firmwares/HME-4/202512040647/HME-4_202512040647_110620.rbl)</sub>
+
 ## VNSEMINI-0 — Micro v276 — 2026-12-07
 
 - Optimize the reliability of the Local API for use within the local network.

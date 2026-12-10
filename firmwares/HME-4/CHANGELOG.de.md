@@ -2,6 +2,12 @@
 
 [🇬🇧 English](CHANGELOG.md) · 🇩🇪 **Deutsch**
 
+## v202512040647 — 2026-12-10
+
+_Keine Release Notes._
+
+<sub>Issue [#82](../../../../issues/82) · Datei `HME-4_202512040647_110620.rbl` · SHA-256 `63c2f3531306…`</sub>
+
 ## v202506141125 — 2026-08-21
 
 _Keine Release Notes._

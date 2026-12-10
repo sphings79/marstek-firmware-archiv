@@ -1,0 +1,26 @@
+{
+  "firmwareType": null,
+  "url": "https://static-eu.marstekenergy.com/uploads/ota/20260721/202512040647_110620.rbl",
+  "apiResponse": {
+    "code": 1,
+    "show": 0,
+    "msg": "ok",
+    "data": {
+      "version": "202512040647",
+      "url": "https://static-eu.marstekenergy.com/uploads/ota/20260721/202512040647_110620.rbl"
+    }
+  },
+  "deviceType": "HME-4",
+  "version": "202512040647",
+  "releaseNote": "",
+  "releaseNoteDE": "",
+  "releaseNoteEN": "",
+  "archivedAt": "2026-12-10T09:33:22Z",
+  "archivedFilename": "HME-4_202512040647_110620.rbl",
+  "archivedFilesize": 682928,
+  "archivedSha256": "63c2f353130634ce55297be7e371b2121ef81954ab2c0deb35326edeedfdbe92",
+  "apiCrc": null,
+  "apiSize": null,
+  "verified": null,
+  "issueNumber": 82
+}

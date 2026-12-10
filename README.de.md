@@ -1,7 +1,7 @@
 # Marstek Firmware Archiv
 
 [![Stars](https://img.shields.io/github/stars/sphings79/marstek-firmware-archiv?style=flat&logo=github&label=Sterne)](https://github.com/sphings79/marstek-firmware-archiv/stargazers)
-[![Firmware](https://img.shields.io/badge/Firmware--Dateien-85-blue)](#verfügbare-firmware)
+[![Firmware](https://img.shields.io/badge/Firmware--Dateien-86-blue)](#verfügbare-firmware)
 [![Updated](https://img.shields.io/github/last-commit/sphings79/marstek-firmware-archiv?label=zuletzt%20aktualisiert)](https://github.com/sphings79/marstek-firmware-archiv/commits/main)
 
 [🇬🇧 English](README.md) · 🇩🇪 **Deutsch**
@@ -35,7 +35,7 @@ Englisch, SHA-256-Prüfsumme, Dateigröße und Changelog pro Version.
 |------------|--------|----------|
 | `HMA-1` | — | [1 Version](#hma-1) |
 | `HME-3` | Marstek Smart Meter CT002 / P1 | [4 Versionen](#hme-3--marstek-smart-meter-ct002--p1) |
-| `HME-4` | Marstek Smart Meter CT002 / P1 | [3 Versionen](#hme-4--marstek-smart-meter-ct002--p1) |
+| `HME-4` | Marstek Smart Meter CT002 / P1 | [4 Versionen](#hme-4--marstek-smart-meter-ct002--p1) |
 | `HMG-1` | Marstek Venus E 2.0 | [1 Version](#hmg-1--marstek-venus-e-20) |
 | `HMG-50` | Marstek Venus E Gen 1/2 | [8 Versionen](#hmg-50--marstek-venus-e-gen-12) |
 | `HMI-1` | Marstek Saturn M Microinverter 800 W | [1 Version](#hmi-1--marstek-saturn-m-microinverter-800-w) |
@@ -98,6 +98,7 @@ einreichen:
 
 | Version | Größe | Hinzugefügt | Download | Issue | Änderungen |
 |---------|-------|-------------|----------|-------|------------|
+| v202512040647 | 666.92 KB | 2026-12-10 | [📁 HME-4_202512040647_110620.rbl](firmwares/HME-4/202512040647/HME-4_202512040647_110620.rbl) | [#82](../../issues/82) |  |
 | v202506141125 | 662.03 KB | 2026-08-21 | [📁 202506141125_HME-4_20250625175845d30f22583.rbl](firmwares/HME-4/202506141125/202506141125_HME-4_20250625175845d30f22583.rbl) | [#32](../../issues/32) |  |
 | v124 | 72 KB | 2026-08-12 | [📁 124_HME-4_20250915163554648799838.bin](firmwares/HME-4/124/124_HME-4_20250915163554648799838.bin) | [#9](../../issues/9) | UDP-Protokoll v4: Fehler beim UDP-Reset behoben |
 | v120 | 66 KB | 2025-08-25 | [📁 120_HME-4_202507021110400569f6547.bin](firmwares/HME-4/120/120_HME-4_202507021110400569f6547.bin) | [↗ ref](https://github.com/rweijnen/marstek-firmware-archive) | 1. UDP-Empfang und Neustartverhalten optimiert<br>2. Bluetooth-Befehl zum Aktualisieren des Quectel-Moduls ergänzt<br>3. Anzahl verbindbarer Slave-Geräte auf 15 erhöht |
@@ -327,8 +328,8 @@ einreichen:
 
 ---
 
-**Firmware-Dateien gesamt:** 85
-**Zuletzt aktualisiert:** 2026-12-07 02:39:53 UTC
+**Firmware-Dateien gesamt:** 86
+**Zuletzt aktualisiert:** 2026-12-10 09:33:22 UTC
 
 ## Mitmachen
 
