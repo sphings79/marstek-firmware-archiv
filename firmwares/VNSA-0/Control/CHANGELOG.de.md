@@ -75,3 +75,13 @@
 
 <sub>Issue [#38](../../../../../issues/38) · Datei `148_control_VNSA-0_app_0148_0330_104509.bin` · SHA-256 `02b5088cc9cf…`</sub>
 
+## v147 — 2026-12-16
+
+_Aufbauend auf dem bisherigen v147:_
+
+- Anbindung deutscher Stromzähler optimiert
+- Konfiguration des Drittanbieter-Servers im Ethernet-Betrieb optimiert
+- Gelegentlich ausbleibende HTTP-Datenübertragungen behoben
+
+<sub>Issue [#83](../../../../../issues/83) · Datei `147_control_VNSA-0_20260128172708cb8110237.bin` · SHA-256 `58566b93ba65…`</sub>
+

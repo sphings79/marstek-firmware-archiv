@@ -1,7 +1,7 @@
 # Marstek Firmware Archive
 
 [![Stars](https://img.shields.io/github/stars/sphings79/marstek-firmware-archiv?style=flat&logo=github&label=stars)](https://github.com/sphings79/marstek-firmware-archiv/stargazers)
-[![Firmware](https://img.shields.io/badge/firmware--files-86-blue)](#available-firmware)
+[![Firmware](https://img.shields.io/badge/firmware--files-87-blue)](#available-firmware)
 [![Updated](https://img.shields.io/github/last-commit/sphings79/marstek-firmware-archiv?label=last%20updated)](https://github.com/sphings79/marstek-firmware-archiv/commits/main)
 
 🇬🇧 **English** · [🇩🇪 Deutsch](README.de.md)
@@ -43,7 +43,7 @@ SHA-256 checksum, file size and a per-device changelog.
 | `HMJ-2` | Marstek Saturn / B2500 v2 | [4 versions](#hmj-2--marstek-saturn--b2500-v2) |
 | `JPLS-8H` | Marstek Jupiter C Plus | [6 versions](#jpls-8h--marstek-jupiter-c-plus) |
 | `SMR-0` | Marstek P1 Meter CT003 | [1 version](#smr-0--marstek-p1-meter-ct003) |
-| `VNSA-0` | Marstek Venus A | [16 versions](#vnsa-0--marstek-venus-a) |
+| `VNSA-0` | Marstek Venus A | [17 versions](#vnsa-0--marstek-venus-a) |
 | `VNSD-0` | Marstek Venus D | [14 versions](#vnsd-0--marstek-venus-d) |
 | `VNSE3-0` | Marstek Venus E 3.0 | [19 versions](#vnse3-0--marstek-venus-e-30) |
 | `VNSEMINI-0` | Marstek Venus E Mini | [5 versions](#vnsemini-0--marstek-venus-e-mini) |
@@ -207,6 +207,7 @@ automatically:
 | v149 | 374 KB | 2026-08-12 | [📁 149_control_VNSA-0_app_0149_0528_102448.bin](firmwares/VNSA-0/Control/149/149_control_VNSA-0_app_0149_0528_102448.bin) | [#23](../../issues/23) | 1. Added further OpenAPI functions; fixed the ES interface returning PV data as 0 and UPS being displayed incorrectly after a manual switchover<br>2. Added a recovery mechanism for I²C deadlocks, fixing EEPROM read errors<br>3. Added support for French electricity meters<br>4. Extended the HTTP upload with the IP address and the cumulative battery charge/discharge energy (VE3 only)<br>5. Optimised surplus feed-in to the grid<br>6. Fixed the DOD configuration being sent incorrectly<br>7. Changed the HTTP upload interval to 5 minutes; fixed incorrect cell voltage readings on the VA<br>8. Maximum power configuration is now supported |
 | v148.7 (Beta) | 374 KB | 2026-08-12 | [📁 1487_control_VNSA-0_app_1487_0511_1_155731.bin](firmwares/VNSA-0/Control/1487/1487_control_VNSA-0_app_1487_0511_1_155731.bin) | [#2](../../issues/2) | 1. Added further OpenAPI functions (see the OpenAPI documentation); fixed the ES interface returning PV data as 0 and UPS being displayed incorrectly after a manual switchover<br>2. Added a recovery mechanism for I²C deadlocks, fixing EEPROM read errors<br>3. Added support for French electricity meters<br>4. Extended the HTTP upload with the IP address and the cumulative battery charge/discharge energy (VE3 only)<br>5. Optimised surplus feed-in to the grid<br>6. Fixed the DOD setting being sent incorrectly from the app<br>7. Added parallel updating of several devices in Wi-Fi mode (enabled in special builds only) |
 | v148 | 368 KB | 2026-09-05 | [📁 148_control_VNSA-0_app_0148_0330_104509.bin](firmwares/VNSA-0/Control/148/148_control_VNSA-0_app_0148_0330_104509.bin) | [#38](../../issues/38) | Monthly update 148 |
+| v147 | 362 KB | 2026-12-16 | [📁 147_control_VNSA-0_20260128172708cb8110237.bin](firmwares/VNSA-0/Control/147/147_control_VNSA-0_20260128172708cb8110237.bin) | [#83](../../issues/83) | *Based on the existing v147:*<br>1. Improved the connection to German electricity meters<br>2. Improved third-party server configuration in Ethernet mode<br>3. Fixed occasionally missing HTTP data uploads |
 
 #### FC41D
 
@@ -328,8 +329,8 @@ automatically:
 
 ---
 
-**Firmware files in total:** 86
-**Last updated:** 2026-12-10 09:33:22 UTC
+**Firmware files in total:** 87
+**Last updated:** 2026-12-16 09:28:28 UTC
 
 ## Contributing
 

@@ -2,6 +2,16 @@
 
 [🇬🇧 English](CHANGELOG.md) · 🇩🇪 **Deutsch**
 
+## Control v147 — 2026-12-16
+
+_Aufbauend auf dem bisherigen v147:_
+
+- Anbindung deutscher Stromzähler optimiert
+- Konfiguration des Drittanbieter-Servers im Ethernet-Betrieb optimiert
+- Gelegentlich ausbleibende HTTP-Datenübertragungen behoben
+
+<sub>Issue [#83](../../../../issues/83) · Datei `147_control_VNSA-0_20260128172708cb8110237.bin` · SHA-256 `58566b93ba65…`</sub>
+
 ## Control v149.1 (Beta) — 2026-10-12
 
 - V149 Alternativversion

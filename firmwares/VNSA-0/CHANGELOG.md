@@ -2,6 +2,16 @@
 
 🇬🇧 **English** · [🇩🇪 Deutsch](CHANGELOG.de.md)
 
+## Control v147 — 2026-12-16
+
+_Based on the existing v147:_
+
+- Improved the connection to German electricity meters
+- Improved third-party server configuration in Ethernet mode
+- Fixed occasionally missing HTTP data uploads
+
+<sub>Issue [#83](../../../../issues/83) · File `147_control_VNSA-0_20260128172708cb8110237.bin` · SHA-256 `58566b93ba65…`</sub>
+
 ## Control v149.1 (Beta) — 2026-10-12
 
 - V149 Alternate

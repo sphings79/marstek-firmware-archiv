@@ -4,6 +4,16 @@
 
 Alle archivierten Firmware-Versionen, chronologisch (neueste zuerst).
 
+## VNSA-0 — Control v147 — 2026-12-16
+
+_Aufbauend auf dem bisherigen v147:_
+
+- Anbindung deutscher Stromzähler optimiert
+- Konfiguration des Drittanbieter-Servers im Ethernet-Betrieb optimiert
+- Gelegentlich ausbleibende HTTP-Datenübertragungen behoben
+
+<sub>Issue [#83](issues/83) · [147_control_VNSA-0_20260128172708cb8110237.bin](firmwares/VNSA-0/Control/147/147_control_VNSA-0_20260128172708cb8110237.bin)</sub>
+
 ## HME-4 — v202512040647 — 2026-12-10
 
 _Keine Release Notes._

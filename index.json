@@ -288,6 +288,18 @@
      "noteDE": "Monats-Update 148"
     },
     {
+     "type": "Control",
+     "version": "147",
+     "display": "147",
+     "beta": false,
+     "file": "firmwares/VNSA-0/Control/147/147_control_VNSA-0_20260128172708cb8110237.bin",
+     "size": 370688,
+     "sha256": "58566b93ba658f397600c62963c3bc2161a6eace22e7b21bf8f7c8c8c653bc46",
+     "date": "2026-12-16",
+     "noteEN": "Based on the existing v147:\n1. Improved the connection to German electricity meters\n2. Improved third-party server configuration in Ethernet mode\n3. Fixed occasionally missing HTTP data uploads",
+     "noteDE": "Aufbauend auf dem bisherigen v147:\n1. Anbindung deutscher Stromzähler optimiert\n2. Konfiguration des Drittanbieter-Servers im Ethernet-Betrieb optimiert\n3. Gelegentlich ausbleibende HTTP-Datenübertragungen behoben"
+    },
+    {
      "type": "Micro",
      "version": "1211",
      "display": "121.1",
