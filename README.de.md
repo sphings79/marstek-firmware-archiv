@@ -1,7 +1,7 @@
 # Marstek Firmware Archiv
 
 [![Stars](https://img.shields.io/github/stars/sphings79/marstek-firmware-archiv?style=flat&logo=github&label=Sterne)](https://github.com/sphings79/marstek-firmware-archiv/stargazers)
-[![Firmware](https://img.shields.io/badge/Firmware--Dateien-87-blue)](#verfügbare-firmware)
+[![Firmware](https://img.shields.io/badge/Firmware--Dateien-88-blue)](#verfügbare-firmware)
 [![Updated](https://img.shields.io/github/last-commit/sphings79/marstek-firmware-archiv?label=zuletzt%20aktualisiert)](https://github.com/sphings79/marstek-firmware-archiv/commits/main)
 
 [🇬🇧 English](README.md) · 🇩🇪 **Deutsch**
@@ -45,7 +45,7 @@ Englisch, SHA-256-Prüfsumme, Dateigröße und Changelog pro Version.
 | `SMR-0` | Marstek P1 Meter CT003 | [1 Version](#smr-0--marstek-p1-meter-ct003) |
 | `VNSA-0` | Marstek Venus A | [17 Versionen](#vnsa-0--marstek-venus-a) |
 | `VNSD-0` | Marstek Venus D | [14 Versionen](#vnsd-0--marstek-venus-d) |
-| `VNSE3-0` | Marstek Venus E 3.0 | [19 Versionen](#vnse3-0--marstek-venus-e-30) |
+| `VNSE3-0` | Marstek Venus E 3.0 | [20 Versionen](#vnse3-0--marstek-venus-e-30) |
 | `VNSEMINI-0` | Marstek Venus E Mini | [5 Versionen](#vnsemini-0--marstek-venus-e-mini) |
 
 Der Gerätecode steht in der Marstek-App bzw. wird vom
@@ -303,6 +303,7 @@ einreichen:
 |---------|-------|-------------|----------|-------|------------|
 | v121.0 (Beta) | 117 KB | 2026-11-13 | [📁 1210_micro_VNSE3-0_inv_app_1210_1110_ota_155120.bin](firmwares/VNSE3-0/Micro/1210/1210_micro_VNSE3-0_inv_app_1210_1110_ota_155120.bin) | - | Optimieren Sie das Phänomen, dass die Sicherung von Zeit zu Zeit getrennt wird |
 | v119 | 117 KB | 2026-08-12 | [📁 119_micro_VNSE3-0_inv_app_0119_0326_ota_152726.bin](firmwares/VNSE3-0/Micro/119/119_micro_VNSE3-0_inv_app_0119_0326_ota_152726.bin) | [#14](../../issues/14) | Behoben: unterhalb von 6 % SOC wurde die Zwangsladung nicht gestartet |
+| v117 | 117 KB | 2026-12-16 | [📁 117_micro_VNSE3-0_202601211146163207f0416.bin](firmwares/VNSE3-0/Micro/117/117_micro_VNSE3-0_202601211146163207f0416.bin) | [#84](../../issues/84) | 1. Neuer netzunabhängiger Anschluss kann bis zum niedrigsten SoC = 8 % entladen werden<br>2. Neuer netzunabhängiger 16 A-1s-Schutz<br>3. Hinzufügen der Statistik zur Entlademenge des netzunabhängigen Anschlusses |
 | v116 | 115 KB | 2026-09-24 | [📁 116_micro_VNSE3-0_20251128103443b389c9748.bin](firmwares/VNSE3-0/Micro/116/116_micro_VNSE3-0_20251128103443b389c9748.bin) | [#45](../../issues/45) | Optimieren Sie das Problem, dass der Akku nach längerem Stehenlassen des Geräts stark entladen ist, was dazu führt, dass der Ladevorgang nicht erzwungen werden kann. |
 
 ### VNSEMINI-0 — Marstek Venus E Mini
@@ -329,8 +330,8 @@ einreichen:
 
 ---
 
-**Firmware-Dateien gesamt:** 87
-**Zuletzt aktualisiert:** 2026-12-16 09:28:28 UTC
+**Firmware-Dateien gesamt:** 88
+**Zuletzt aktualisiert:** 2026-12-16 21:45:35 UTC
 
 ## Mitmachen
 

@@ -4,6 +4,14 @@
 
 Alle archivierten Firmware-Versionen, chronologisch (neueste zuerst).
 
+## VNSE3-0 — Micro v117 — 2026-12-16
+
+- Neuer netzunabhängiger Anschluss kann bis zum niedrigsten SoC = 8 % entladen werden
+- Neuer netzunabhängiger 16 A-1s-Schutz
+- Hinzufügen der Statistik zur Entlademenge des netzunabhängigen Anschlusses
+
+<sub>Issue [#84](issues/84) · [117_micro_VNSE3-0_202601211146163207f0416.bin](firmwares/VNSE3-0/Micro/117/117_micro_VNSE3-0_202601211146163207f0416.bin)</sub>
+
 ## VNSA-0 — Control v147 — 2026-12-16
 
 _Aufbauend auf dem bisherigen v147:_

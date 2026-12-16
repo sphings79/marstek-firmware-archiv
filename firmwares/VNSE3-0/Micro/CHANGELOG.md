@@ -14,6 +14,14 @@
 
 <sub>Issue [#14](../../../../../issues/14) · File `119_micro_VNSE3-0_inv_app_0119_0326_ota_152726.bin` · SHA-256 `3c834d677e0d…`</sub>
 
+## v117 — 2026-12-16
+
+- Added off-grid port that can discharge to a minimum SOC of 8%.
+- Added off-grid 16A 1s protection
+- Added statistics for off-grid port discharge capacity
+
+<sub>Issue [#84](../../../../../issues/84) · File `117_micro_VNSE3-0_202601211146163207f0416.bin` · SHA-256 `4e981ad9ccff…`</sub>
+
 ## v116 — 2026-09-24
 
 - Optimization After the device has been stationary for a long time, the battery is seriously out of power and cannot be strongly charged.

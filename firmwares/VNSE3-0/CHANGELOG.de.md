@@ -2,6 +2,14 @@
 
 [🇬🇧 English](CHANGELOG.md) · 🇩🇪 **Deutsch**
 
+## Micro v117 — 2026-12-16
+
+- Neuer netzunabhängiger Anschluss kann bis zum niedrigsten SoC = 8 % entladen werden
+- Neuer netzunabhängiger 16 A-1s-Schutz
+- Hinzufügen der Statistik zur Entlademenge des netzunabhängigen Anschlusses
+
+<sub>Issue [#84](../../../../issues/84) · Datei `117_micro_VNSE3-0_202601211146163207f0416.bin` · SHA-256 `4e981ad9ccff…`</sub>
+
 ## Control v401 — 2026-11-24
 
 - Blockieren Sie alle Reset-Vorgänge, die durch Netzwerkprobleme verursacht werden könnten, exklusiv für die Ukraine

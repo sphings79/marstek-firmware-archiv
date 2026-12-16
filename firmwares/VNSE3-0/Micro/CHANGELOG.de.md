@@ -14,6 +14,14 @@
 
 <sub>Issue [#14](../../../../../issues/14) · Datei `119_micro_VNSE3-0_inv_app_0119_0326_ota_152726.bin` · SHA-256 `3c834d677e0d…`</sub>
 
+## v117 — 2026-12-16
+
+- Neuer netzunabhängiger Anschluss kann bis zum niedrigsten SoC = 8 % entladen werden
+- Neuer netzunabhängiger 16 A-1s-Schutz
+- Hinzufügen der Statistik zur Entlademenge des netzunabhängigen Anschlusses
+
+<sub>Issue [#84](../../../../../issues/84) · Datei `117_micro_VNSE3-0_202601211146163207f0416.bin` · SHA-256 `4e981ad9ccff…`</sub>
+
 ## v116 — 2026-09-24
 
 - Optimieren Sie das Problem, dass der Akku nach längerem Stehenlassen des Geräts stark entladen ist, was dazu führt, dass der Ladevorgang nicht erzwungen werden kann.

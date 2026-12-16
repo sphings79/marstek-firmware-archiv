@@ -2,6 +2,14 @@
 
 🇬🇧 **English** · [🇩🇪 Deutsch](CHANGELOG.de.md)
 
+## Micro v117 — 2026-12-16
+
+- Added off-grid port that can discharge to a minimum SOC of 8%.
+- Added off-grid 16A 1s protection
+- Added statistics for off-grid port discharge capacity
+
+<sub>Issue [#84](../../../../issues/84) · File `117_micro_VNSE3-0_202601211146163207f0416.bin` · SHA-256 `4e981ad9ccff…`</sub>
+
 ## Control v401 — 2026-11-24
 
 - Block all reset operations that may be caused by network issues; for use in Ukraine only

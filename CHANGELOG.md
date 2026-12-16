@@ -4,6 +4,14 @@
 
 Every archived firmware version, newest first.
 
+## VNSE3-0 — Micro v117 — 2026-12-16
+
+- Added off-grid port that can discharge to a minimum SOC of 8%.
+- Added off-grid 16A 1s protection
+- Added statistics for off-grid port discharge capacity
+
+<sub>Issue [#84](issues/84) · [117_micro_VNSE3-0_202601211146163207f0416.bin](firmwares/VNSE3-0/Micro/117/117_micro_VNSE3-0_202601211146163207f0416.bin)</sub>
+
 ## VNSA-0 — Control v147 — 2026-12-16
 
 _Based on the existing v147:_
