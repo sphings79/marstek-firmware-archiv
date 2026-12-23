@@ -1,0 +1,32 @@
+{
+  "url": "https://static-eu.marstekcloud.com/uploads/ota/20261012/JPLS_BMS_V39_APP_20261012_ota_181904.bin",
+  "apiResponse": {
+    "code": "1",
+    "content": "English",
+    "newVerion": "39",
+    "otaWay": "otaSelfBoot",
+    "data": "https://static-eu.marstekcloud.com/uploads/ota/20261012/JPLS_BMS_V39_APP_20261012_ota_181904.bin",
+    "english": "small reange test,no oush",
+    "chinese": "小批量测试，非批准请勿推送！！！",
+    "japanese": "",
+    "remark": "优化切包故障",
+    "is_boot": "N",
+    "is_http": "N",
+    "size": 96256,
+    "crc": ""
+  },
+  "deviceType": "JPLS-8H",
+  "firmwareType": null,
+  "version": "39",
+  "releaseNote": "small reange test,no oush",
+  "releaseNoteDE": "small reange test,no oush",
+  "releaseNoteEN": "small reange test,no oush",
+  "archivedAt": "2026-12-23T17:08:36Z",
+  "archivedFilename": "39_JPLS-8H_JPLS_BMS_V39_APP_20261012_ota_181904.bin",
+  "archivedFilesize": 96256,
+  "archivedSha256": "f330b4ff805b6b2af1722ec97bbe5e4519609975c20236c27166a57987207b69",
+  "apiCrc": null,
+  "apiSize": null,
+  "verified": null,
+  "issueNumber": null
+}
