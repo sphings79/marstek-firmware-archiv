@@ -2,6 +2,12 @@
 
 [🇬🇧 English](CHANGELOG.md) · 🇩🇪 **Deutsch**
 
+## v39 — 2026-12-23
+
+- small reange test,no oush
+
+<sub>Datei `39_JPLS-8H_JPLS_BMS_V39_APP_20261012_ota_181904.bin` · SHA-256 `f330b4ff805b…`</sub>
+
 ## v142 — 2026-11-30
 
 - Versionsupdate 142

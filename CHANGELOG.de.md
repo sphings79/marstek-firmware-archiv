@@ -4,6 +4,12 @@
 
 Alle archivierten Firmware-Versionen, chronologisch (neueste zuerst).
 
+## JPLS-8H — v39 — 2026-12-23
+
+- small reange test,no oush
+
+<sub>[39_JPLS-8H_JPLS_BMS_V39_APP_20261012_ota_181904.bin](firmwares/JPLS-8H/39/39_JPLS-8H_JPLS_BMS_V39_APP_20261012_ota_181904.bin)</sub>
+
 ## VNSE3-0 — Micro v117 — 2026-12-16
 
 - Neuer netzunabhängiger Anschluss kann bis zum niedrigsten SoC = 8 % entladen werden
