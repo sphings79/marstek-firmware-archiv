@@ -1,7 +1,7 @@
 # Marstek Firmware Archive
 
 [![Stars](https://img.shields.io/github/stars/sphings79/marstek-firmware-archiv?style=flat&logo=github&label=stars)](https://github.com/sphings79/marstek-firmware-archiv/stargazers)
-[![Firmware](https://img.shields.io/badge/firmware--files-89-blue)](#available-firmware)
+[![Firmware](https://img.shields.io/badge/firmware--files-90-blue)](#available-firmware)
 [![Updated](https://img.shields.io/github/last-commit/sphings79/marstek-firmware-archiv?label=last%20updated)](https://github.com/sphings79/marstek-firmware-archiv/commits/main)
 
 🇬🇧 **English** · [🇩🇪 Deutsch](README.de.md)
@@ -41,7 +41,7 @@ SHA-256 checksum, file size and a per-device changelog.
 | `HMI-1` | Marstek Saturn M Microinverter 800 W | [1 version](#hmi-1--marstek-saturn-m-microinverter-800-w) |
 | `HMI-5` | Marstek Saturn M2-1000 Microinverter 1000 W | [2 versions](#hmi-5--marstek-saturn-m2-1000-microinverter-1000-w) |
 | `HMJ-2` | Marstek Saturn / B2500 v2 | [4 versions](#hmj-2--marstek-saturn--b2500-v2) |
-| `JPLS-8H` | Marstek Jupiter C Plus | [7 versions](#jpls-8h--marstek-jupiter-c-plus) |
+| `JPLS-8H` | Marstek Jupiter C Plus | [8 versions](#jpls-8h--marstek-jupiter-c-plus) |
 | `SMR-0` | Marstek P1 Meter CT003 | [1 version](#smr-0--marstek-p1-meter-ct003) |
 | `VNSA-0` | Marstek Venus A | [17 versions](#vnsa-0--marstek-venus-a) |
 | `VNSD-0` | Marstek Venus D | [14 versions](#vnsd-0--marstek-venus-d) |
@@ -173,6 +173,7 @@ automatically:
 |---------|------|-------|----------|-------|---------|
 | v217 | 96 KB | 2026-11-02 | [📁 217_JPLS-8H_20251014151654c62ef6524.bin](firmwares/JPLS-8H/217/217_JPLS-8H_20251014151654c62ef6524.bin) | [#60](../../issues/60) | Shorten the time to unlock BMS |
 | v213 | 96 KB | 2026-11-23 | [📁 213_JPLS-8H_20250818162315786f61350.bin](firmwares/JPLS-8H/213/213_JPLS-8H_20250818162315786f61350.bin) | [#74](../../issues/74) | Modify the photovoltaic open-circuit voltage threshold; the rest is consistent with 212. |
+| v144 | 166 KB | 2026-12-25 | [📁 144_JPLS-8H_app_0144_1201_163117.bin](firmwares/JPLS-8H/144/144_JPLS-8H_app_0144_1201_163117.bin) | - | Optimising the packet splitting issue requires synchronised updates with the BMS |
 | v143 | 166 KB | 2026-11-08 | [📁 143_JPLS-8H_app_0143_1012_182945.bin](firmwares/JPLS-8H/143/143_JPLS-8H_app_0143_1012_182945.bin) | - | http data upload adds SOC and MOS status of each package in BMS |
 | v142 | 166 KB | 2026-11-30 | [📁 142_JPLS-8H_app_0142_0331_155951.bin](firmwares/JPLS-8H/142/142_JPLS-8H_app_0142_0331_155951.bin) | [#78](../../issues/78) | Version Update 142 |
 | v39 | 94 KB | 2026-12-23 | [📁 39_JPLS-8H_JPLS_BMS_V39_APP_20261012_ota_181904.bin](firmwares/JPLS-8H/39/39_JPLS-8H_JPLS_BMS_V39_APP_20261012_ota_181904.bin) | - | small reange test,no oush |
@@ -331,8 +332,8 @@ automatically:
 
 ---
 
-**Firmware files in total:** 89
-**Last updated:** 2026-12-23 17:08:36 UTC
+**Firmware files in total:** 90
+**Last updated:** 2026-12-25 16:55:15 UTC
 
 ## Contributing
 
