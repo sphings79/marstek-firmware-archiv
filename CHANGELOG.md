@@ -4,6 +4,12 @@
 
 Every archived firmware version, newest first.
 
+## JPLS-8H — v144 — 2026-12-25
+
+- Optimising the packet splitting issue requires synchronised updates with the BMS
+
+<sub>[144_JPLS-8H_app_0144_1201_163117.bin](firmwares/JPLS-8H/144/144_JPLS-8H_app_0144_1201_163117.bin)</sub>
+
 ## JPLS-8H — v39 — 2026-12-23
 
 - small reange test,no oush

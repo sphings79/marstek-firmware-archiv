@@ -1,0 +1,32 @@
+{
+  "url": "https://static-eu.marstekcloud.com/uploads/ota/20261221/JPLS-8H_app_0144_1201_163117.bin",
+  "apiResponse": {
+    "code": "1",
+    "content": "English",
+    "newVerion": "144",
+    "otaWay": "otaSelfBoot",
+    "data": "https://static-eu.marstekcloud.com/uploads/ota/20261221/JPLS-8H_app_0144_1201_163117.bin",
+    "english": "Optimising the packet splitting issue requires synchronised updates with the BMS",
+    "chinese": "优化切包问题 需搭配bms同步更新",
+    "japanese": "",
+    "remark": "优化切包问题 需搭配bms同步更新",
+    "is_boot": "N",
+    "is_http": "N",
+    "size": 169984,
+    "crc": ""
+  },
+  "deviceType": "JPLS-8H",
+  "firmwareType": null,
+  "version": "144",
+  "releaseNote": "Optimising the packet splitting issue requires synchronised updates with the BMS",
+  "releaseNoteDE": "Optimising the packet splitting issue requires synchronised updates with the BMS",
+  "releaseNoteEN": "Optimising the packet splitting issue requires synchronised updates with the BMS",
+  "archivedAt": "2026-12-25T16:55:15Z",
+  "archivedFilename": "144_JPLS-8H_app_0144_1201_163117.bin",
+  "archivedFilesize": 169984,
+  "archivedSha256": "696f8d2baf4127c0a41d19bc28c9b8ecaec6baa46ce1456dcaafc0592a94c976",
+  "apiCrc": null,
+  "apiSize": null,
+  "verified": null,
+  "issueNumber": null
+}
